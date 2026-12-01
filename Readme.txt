@@ -48,9 +48,12 @@ Sau đó, cứ việc chạy  các lệnh sau:
 
 		Admin: admin / admin123
 
-		Thủ kho: thukho1 / 123456
+		Thủ kho: thukho01 / 123456
 
-		Bán hàng: banhang1 / 123456
+		Bán hàng: 
+		duocsi01 123456
+		duocsi02 123456
+		thukho02 123456
 
 ****** NẾU MUỐN SỬA DỰ ÁN *******
 
